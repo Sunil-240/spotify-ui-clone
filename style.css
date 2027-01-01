@@ -1,0 +1,540 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Montserrat;
+}
+
+.hide {
+    display: none;
+}
+
+body {
+    background-color: black;
+    color: white;
+    overflow: hidden;
+}
+
+.main {
+    height: 100vh;
+    display: flex;
+}
+
+.sidebar {
+    width: 340px;
+    height: calc(100vh - 64px);
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.main-content {
+    flex: 1;
+    margin: 0.5rem 0.5rem 0.5rem 0;
+    height: calc(100vh - 87px);
+    border-radius: 0.5rem;
+    background-color: #121212;
+    /* padding: 0 1.15rem 1.3rem 1.15rem; */
+    overflow: hidden auto;
+}
+
+.music-player {
+    position: fixed;
+    bottom: 0;
+    width: 100vw;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    background-color: black;
+}
+
+.nav-phone{
+    display: none;
+}
+
+.nav,
+.library {
+    /* margin: 8px; */
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.5rem;
+    height: 115px;
+    background-color: #121212;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 10px
+}
+
+.nav-options {
+    padding-left: 0.75rem;
+    display: flex;
+    align-items: center;
+}
+
+.blur {
+    opacity: 0.6;
+    transition: all 0.3s ease;
+}
+
+.blur:hover {
+    opacity: 1;
+}
+
+.nav-options a {
+    padding-left: 0.8rem;
+    line-height: 40px;
+    text-decoration: none;
+    font-weight: 700;
+    color: white;
+}
+
+.nav-options i {
+    font-size: 1.3rem;
+}
+
+.library {
+    padding: 15px;
+    flex: 1;
+    justify-content: start;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+}
+
+.lib-options img {
+    width: 1.25rem;
+}
+
+.icons {
+    display: flex;
+    width: 80px;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.lib-cards1,
+.lib-cards2 {
+    background-color: #232323;
+    border-radius: 0.5rem;
+    margin: 0.5rem 0;
+    padding: 0.7rem 1.25rem;
+}
+
+.lib-cards1 {
+    height: 130px;
+}
+
+.lib-cards2 {
+    height: 170px;
+}
+
+.card1,
+.card2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card1 {
+    height: 100px;
+}
+
+.card2 {
+    height: 140px;
+}
+
+.line1 {
+
+    font-weight: 600;
+}
+
+.line2 {
+    font-size: 0.85rem;
+    opacity: 0.95;
+}
+
+.btn {
+    border: none;
+    background-color: white;
+    font-weight: 700;
+    padding: 0.65rem 1.5rem;
+    border-radius: 20px;
+    width: fit-content;
+    cursor: pointer;
+}
+
+.top{
+    display: none;
+}
+
+.sticky-navbar {
+    position: sticky;
+    top: 0;
+    /* border: 2px solid red; */
+    background-color: #121212;
+    padding: 0.7rem 1.15rem;
+    margin-bottom: 0.8rem;
+    display: flex;
+    justify-content: space-between;
+    z-index: 1;
+}
+
+.back-for img {
+    width: 2.2rem;
+    padding: 0.5rem;
+    border-radius: 50%;
+    background-color: black;
+    margin-right: 0.3rem;
+}
+
+.back-for :first-child {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.back-for :last-child {
+    cursor: pointer;
+}
+
+.btn-group .btn {
+    padding: 0.65rem 1rem;
+}
+
+.install-btn {
+    background-color: black;
+    color: white;
+}
+
+.btn-group {
+    display: flex;
+    justify-content: space-around;
+    width: 345px;
+    align-items: center;
+}
+
+.btn-group>i {
+    width: 2.2rem;
+    padding: 0.5rem;
+    border-radius: 50%;
+    background-color: black;
+    cursor: pointer;
+}
+
+.rise {
+    transition: all 0.2s ease;
+}
+
+.rise:hover {
+    transform: scale(1.05);
+}
+
+.content {
+    padding: 0 1.15rem;
+}
+
+.card-container {
+    height: 360px;
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.card {
+    width: 210px;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    transition: all 0.1s ease;
+}
+
+.card:hover {
+    background-color: #232323;
+}
+
+.card p {
+    margin-top: 0.5rem;
+}
+
+.card img {
+    width: 180px;
+    border-radius: 0.5rem;
+}
+
+.details {
+    width: 160px;
+    height: 75px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 5px;
+
+    min-width: 0;
+}
+
+.card-title {
+    font-weight: 700;
+    font-size: 0.85rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.card-info {
+    font-weight: 600;
+    font-size: 0.75rem;
+    opacity: 0.6;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden
+}
+
+.card-group {
+    display: flex;
+    gap: 1rem;
+}
+
+.img-group {
+    position: relative;
+}
+
+.card .circle {
+    position: absolute;
+    right: 10px;
+    top: 135px;
+    width: 45px;
+    border-radius: 50%;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.card:hover .circle {
+    opacity: 1;
+    transform: translateY(-10px);
+}
+
+
+/* Player Icon */
+.circle {
+    width: 45px;
+    height: 45px;
+    background-color: #1ed760;
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    transition: all 0.3s ease;
+}
+
+.arrow {
+    width: 0;
+    height: 0;
+    position: absolute;
+    top: 13px;
+    left: 17px;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    border-left: 16px solid #000000;
+}
+
+.circle:hover {
+    background-color: #3be477;
+    transform: scale(1.05);
+}
+
+/* Scroll Bar */
+.main-content::-webkit-scrollbar {
+    width: 8px;
+}
+
+.main-content::-webkit-scrollbar-track {
+    /* track is the bg of the scrollbar */
+    border-radius: 4px;
+}
+
+.main-content::-webkit-scrollbar-thumb {
+    /* thumb is the dragable part of the scrollbar */
+    background-color: #52555834;
+    border-radius: 4px;
+}
+
+.main-content::-webkit-scrollbar-thumb:hover {
+    background-color: #44474c9f;
+}
+
+.footer {
+    height: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.line {
+    width: 95%;
+    border-top: 2px solid #323232;
+}
+
+.music-player-phone .back{
+    display: none;
+}
+
+.player {
+    width: 33%;
+    height: 72px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+}
+
+.player-controls {
+    width: 220px;
+    height: 40px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.player-controls .resume-div {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.player-controls img {
+    width: 12px;
+    height: 12px;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: all 0.3s ease;
+}
+
+.player-controls img:hover {
+    opacity: 1;
+    transform: scale(1.05);
+}
+
+#resume-btn {
+    width: 33px;
+    height: 33px;
+    opacity: 1;
+}
+
+.playback-bar {
+    width: 550px;
+    font-size: 0.8rem;
+    display: flex;
+    justify-content: space-around;
+    opacity: 0.8;
+}
+
+.progress-bar {
+    width: 450px;
+    appearance: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.progress-bar::-webkit-slider-runnable-track {
+    background-color: #dddddd;
+    height: 3px;
+    border-radius: 10px;
+}
+
+.progress-bar::-webkit-slider-thumb {
+    appearance: none;
+    position: relative;
+    top: -5px;
+    width: 14px;
+    height: 14px;
+    background-color: #1ed760;
+    border-radius: 50%;
+    transition: all 0.1s ease;
+    opacity: 0;
+}
+
+.progress-bar:hover::-webkit-slider-thumb {
+    opacity: 1;
+}
+
+.album{
+    width: 33%;
+    height: 72px;
+}
+
+.controls{
+    width: 33%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.control-group{
+    width: 380px;
+    height: 72px;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 1rem;
+    /* border: 2px solid blue; */
+}
+
+.current{
+    width: 240px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.current .song-detail{
+    font-size: 0.7rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    cursor: pointer;
+}
+
+.current .song-detail .song-name{
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+.current .song-detail .song-artist{
+    font-weight: 300;
+}
+
+.current i{
+    opacity: 0.7;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.current i:hover{
+    opacity: 1;
+}
+
+.current img{
+    width: 56px;
+    height: 56px;
+    cursor: pointer;
+}
+
+.controls svg{
+    width: 1rem;
+    height: 1rem;
+    fill: rgb(255 255 255 / 70%);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.controls svg:hover{
+    fill: white;
+}
+
+.controls .vol{
+    width: 80px;
+}

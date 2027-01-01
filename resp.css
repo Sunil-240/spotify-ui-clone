@@ -1,0 +1,259 @@
+/* Responsive Design */
+
+@media (max-width: 1200px) {
+    .progress-bar {
+        width: 380px;
+    }
+
+    .playback-bar {
+        width: 450px;
+    }
+
+    .control-group {
+        width: 310px;
+    }
+}
+
+@media (max-width: 1100px) {
+    .progress-bar {
+        width: 300px;
+    }
+
+    .playback-bar {
+        width: 400px;
+    }
+}
+
+@media (max-width: 1050px) {
+    .controls .vol {
+        width: 50px;
+    }
+}
+
+@media (max-width: 1000px) {
+
+    .controls .vol,
+    .fullscr {
+        display: none;
+    }
+}
+
+@media (max-width: 920px) {
+    .current {
+        width: 220px;
+    }
+
+    .progress-bar {
+        width: 280px;
+    }
+
+    .playback-bar {
+        width: 350px;
+    }
+}
+
+@media (max-width: 800px) {
+    .sidebar {
+        width: 100vw;
+        height: 70px;
+        padding: 0;
+        background: transparent;
+        position: fixed;
+        bottom: 0;
+        z-index: 10;
+    }
+
+    .library {
+        display: none;
+    }
+
+    .nav {
+        display: none;
+    }
+
+    .nav-phone {
+        width: 100vw;
+        height: 70px;
+        padding: 0 0.7rem;
+        position: fixed;
+        background-color: rgba(0, 0, 0, 0.9);
+        bottom: 0;
+        z-index: 10;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .nav-phone img,
+    svg {
+        width: 1.35rem;
+        height: 1.35rem;
+    }
+
+    .nav-phone svg {
+        fill: white;
+    }
+
+    .nav-phone i {
+        font-size: 1.35rem;
+    }
+
+    .nav-options {
+        padding-left: 0;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0.6rem;
+    }
+
+    .nav-options a {
+        padding-left: 0;
+        line-height: normal;
+        font-size: 0.65rem;
+        font-weight: 400;
+    }
+
+    .music-player {
+        display: none;
+    }
+
+    .main-content {
+        /* display: none; */
+        margin: 0;
+        height: calc(100vh - 70px);
+        /* height: 100vh; */
+    }
+
+    .card-group {
+        gap: 0.5rem;
+        overflow-x: auto;
+    }
+
+    .card-group::-webkit-scrollbar {
+        display: none;
+    }
+
+    .card:hover .circle {
+        opacity: 0;
+    }
+
+    .card {
+        width: 173px;
+    }
+
+    .card img {
+        width: 140px;
+    }
+
+    .card-container {
+        height: 290px;
+    }
+
+    .sticky-navbar {
+        position: static;
+        background-color: #121212;
+        padding: 0.7rem 1.15rem;
+        margin-bottom: 0.8rem;
+        height: 75px;
+    }
+
+    .sticky-navbar .btn-group,
+    .back-for {
+        display: none;
+    }
+
+    .sticky-navbar .top {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .sticky-navbar .top p {
+        font-size: 1.3rem;
+        font-weight: 700;
+    }
+
+    .sticky-navbar .top i {
+        font-size: 1.4rem;
+        cursor: pointer;
+        transition: all 0.2s ease;
+    }
+
+    .sticky-navbar .top i:active {
+        transform: rotate(45deg);
+    }
+
+    .music-player-phone {
+        background-color: rgba(0, 0, 0, 0.9);
+        padding: 0.2rem;
+    }
+
+    .music-player-phone .back {
+        width: calc(100vw - 0.4rem);
+        height: 70px;
+        padding: 0 10px;
+        position: absolute;
+        bottom: 70px;
+        background-color: #003b3c;
+        border-radius: 0.5rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .music-player-phone img {
+        width: 55px;
+    }
+
+    .music-player-phone .song .song-image {
+        display: flex;
+        align-items: center;
+    }
+
+    .music-player-phone .song {
+        width: 70%;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .music-player-phone .song-info {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .music-player-phone .song-artist {
+        font-size: 0.8rem;
+        font-weight: 400;
+    }
+
+    .music-player-phone .song-name {
+        font-size: 0.8rem;
+        font-weight: 600;
+    }
+
+    .music-player-phone .icon-controls i {
+        font-size: 1.5rem;
+    }
+
+    .music-player-phone .icon-controls {
+        width: 80px;
+        display: flex;
+        justify-content: space-between;
+        gap: 0.8rem;
+    }
+
+    .footer {
+        height: 150px;
+    }
+
+    .footer .line {
+        display: none;
+    }
+}
